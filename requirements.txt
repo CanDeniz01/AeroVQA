@@ -1,0 +1,31 @@
+# ============================================================
+#  UAV Analiz Sistemi — Bağımlılık Listesi
+#  Kurulum: pip install -r requirements.txt
+#  Google Colab için: !pip install -r requirements.txt -q
+# ============================================================
+
+# ── Nesne Tespiti ────────────────────────────────────────────
+ultralytics>=8.0.0          # YOLOv8 modeli
+
+# ── Görsel İşleme ────────────────────────────────────────────
+opencv-python-headless>=4.8.0  # Colab/sunucu ortamı için (GUI gerektirmez)
+Pillow>=10.0.0                 # PIL görsel işlemleri
+numpy>=1.24.0
+
+# ── CLIP / Embedding ─────────────────────────────────────────
+sentence-transformers>=2.6.0   # clip-ViT-B-32 dahil
+
+# ── Vektör Veritabanı ────────────────────────────────────────
+chromadb>=0.4.0                # Kalıcı ChromaDB (PersistentClient)
+
+# ── LLM & Zincir ─────────────────────────────────────────────
+langchain>=0.1.0
+langchain-groq>=0.1.0          # Groq API entegrasyonu (llama3-8b-8192)
+
+# ── Arayüz ───────────────────────────────────────────────────
+gradio>=4.20.0
+
+# ── Opsiyonel / Torch (CLIP için gerekli olabilir) ───────────
+# torch>=2.0.0
+# torchvision>=0.15.0
+# Colab'da torch genellikle önceden kurulu gelir; yorum satırını kaldırmayın.
